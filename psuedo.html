@@ -1,0 +1,72 @@
+<html>
+
+<head>
+    <style>
+        /*
+        1. advanced selectors
+        a.attribute selector
+        */
+        input[type="Text"] {
+            border: 5px rgb(0, 255, 200)solid;
+        }
+
+        ul>li {
+            color: rgb(0, 255, 34)
+        }
+
+        h4+p {
+            color: cadetblue;
+        }
+
+        a:hover {
+            color: rgb(0, 202, 252)
+        }
+
+        li:nth-child(2) {
+            background-color: rgb(2, 3, 0);
+        }
+
+        p:not(#i1) {
+            border: 5px rgb(255, 0, 0) dashed;
+        }
+
+        p::before {
+            content: "Hey  ";
+        }
+
+        p::after {
+            content: "   bye";
+        }
+
+        p::first-letter {
+            font-size: 30px;
+            color: rgb(0, 255, 0)
+        }
+    </style>
+</head>
+
+<body>
+    <a href="#">click here</a>
+
+    <h4 id="i1">Hey</h4>
+    <h4 id="i2">Hey</h4>
+    <p id="i1">Damian</p>
+    <p id="i2">Damian</p>
+    <ul>
+
+        <li>minecraft</li>
+        <li>roblox</li>
+        <li>fortnite</li>
+        <li>rocket league</li>
+
+    </ul>
+    <form>
+
+        Name : <input type="text"><br><br>
+        Age : <input type="number"><br><br>
+        Email : <input type="email">
+
+    </form>
+</body>
+
+</html>
